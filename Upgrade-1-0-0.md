@@ -1,1 +1,0 @@
-The Upgrade is very simple just he has more Knifes
